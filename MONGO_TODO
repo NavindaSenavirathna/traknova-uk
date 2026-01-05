@@ -1,0 +1,5 @@
+db.VehicleType.insert({"type" : "Excavator", "metaCode" : "EXCAVATOR","isActive" : true,"status" : true,"iconURL" : "images/devices/jcb.svg"})
+db.DeviceType.insert({"type" : "Android Mobile", "metaCode" : "MOBILE_APK", "status" : true})
+db.Icon.insert({"name" : "Excavator", "metaCode" : "D_EXCAVATOR", "iconUrl" : "images/devices/jcb.svg", "iconType" : "DEVICE ICON", "status" : true, "isActive" : true})
+db.VehicleInputSensor.insert({"name" : "Clock Meter", "code" : "JCB_METER", "geoIoMap" : [ "2", "Digital Input 2" ], "status" : true, "isActive" : true, "indicatorIcon" : "images/gif/excavator.gif"})
+

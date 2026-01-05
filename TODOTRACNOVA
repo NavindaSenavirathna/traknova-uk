@@ -1,0 +1,30 @@
+db.AddOnFeatureGroup.insert({id:ObjectId("62dc1ae2bf3455a3ff472842"), name:"External Modules", code : "EXTERNAL_MODULES", status:true, isActive:true})
+db.AddOnFeature.insert({ "_id" : ObjectId("62f1515fde35aedeff3a08d3"), "isConfigurable": true, "name" : "External API Module", "code" : "EXTERNAL_API_MODULE", "addOnGroupCode" : "EXTERNAL_MODULES", "addOnGroup" : DBRef("AddOnFeatureGroup", ObjectId("62dc1ae2bf3455a3ff472842")), "subscription" : "DEFAULT", "status" : true, "isActive" : true, "version" : 1 })
+
+db.APIRole.insert([{ "_id" : ObjectId("62f8c731ef3166642c2e5783"), "name" : "External API", "code" : "ROLE_EXTERNAL_API", "description" : "External api user role", "isActive" : true, "status" : true },
+                   { "_id" : ObjectId("62f8c731ef3166642c2e5784"), "name" : "City Bus Mobile User", "code" : "ROLE_CITY_BUS_MOB_USER", "description" : "City bus mobile user", "isActive" : true, "status" : true }])
+
+db.SystemModule.insert({"_id" : ObjectId("62fb2ae8c08e344cb6846f36"), "name" : "Company Admin - Add-On Modules", "code" : "COMPANY_ADMIN_ADDON_MODULES", "unique" : "SYS-MOD-61bb952a126b1", "entity" : "COMPANY_ADMIN", "status" : true, "isActive" : true, "version" : 1, "allowedUserRoles" : [ "ROLE_SUPER_ADMIN", "ROLE_LEGAL_ENTITY_ADMIN", "ROLE_ADMIN" ] }
+)
+db.SystemSubModule.insert({"_id" : ObjectId("62fb2cc7c08e344cb6846f37"), "name" : "Add-On Modules - Index", "code" : "COMPANY_ADMIN_ADD_ON_MODE_INDEX", "unique" : "SUB-MOD-71cb746be1256", "systemModule" : DBRef("SystemModule", ObjectId("62fb2ae8c08e344cb6846f36")), "systemModuleCode" : "SYS-MOD-61bb952a126b1", "status" : true, "isActive" : true, "version" : 1, "allowedUserRoles" : [ "ROLE_SUPER_ADMIN", "ROLE_LEGAL_ENTITY_ADMIN", "ROLE_ADMIN" ] },
+)
+
+------ updated above queries on 20020-08-18 09:45 am ------------
+
+db.SystemModule.insert({ "_id" : ObjectId("635764e1e27918534a411b64"), "name" : "Company Admin - Vehicle Service", "code" : "COMPANY_ADMIN_VEHICLE_SERVICE", "unique" : "SYS-MOD-61bb3507cbd35", "entity" : "COMPANY_ADMIN", "status" : true, "isActive" : true, "version" : 1, "allowedUserRoles" : [ "ROLE_SUPER_ADMIN", "ROLE_LEGAL_ENTITY_ADMIN", "ROLE_ADMIN" ] })
+db.SystemSubModule.insert({ "_id" : ObjectId("63577397e27918534a411b65"), "name" : "Vehicle Services - Index", "code" : "COMPANY_ADMIN_VEHICLES_SERVICES_INDEX", "unique" : "SUB-MOD-61fc145d2de5e", "systemModule" : DBRef("SystemModule", ObjectId("635764e1e27918534a411b64")), "systemModuleCode" : "SYS-MOD-61bb3507cbd35", "status" : true, "isActive" : true, "version" : 1, "allowedUserRoles" : [ "ROLE_SUPER_ADMIN", "ROLE_LEGAL_ENTITY_ADMIN", "ROLE_ADMIN" ] },)
+
+
+db.ServiceItemType.insert({ "_id" : ObjectId("65261a3f3241191718652182"), "name" : "Recursive", "code" : "RECURSIVE", "isRecursive" : true, "isAlertable" : true, "status" : true, "isActive" : true, "createdAt" : ISODate("2023-10-11T03:45:03.915Z"), "updatedAt" : ISODate("2023-10-11T03:45:03.915Z"), "version" : 1, "description" : "Recurrent services" })
+
+db.SystemSubModule.insert({"name" : "TrakNova (Map) - Drive Master", "code" : "COMPANY_ADMIN_FLEET_MGT_DRIVE_MASTER", "unique" : "SUB-MOD-71bb786be756d", "systemModule" : DBRef("SystemModule", ObjectId("61bb732b975a503b390be7f4")), "systemModuleCode" : "SYS-MOD-61bb732b926f1", "status" : true, "isActive" : true, "version" : 1, "allowedUserRoles" : [ "ROLE_SUPER_ADMIN", "ROLE_LEGAL_ENTITY_ADMIN", "ROLE_ADMIN" ] },)
+db.AddOnFeature.insert({
+                         "name": "Drive Master Module",
+                         "code": "DRIVER_MASTER_MODULE",
+                         "addOnGroupCode": "EXTERNAL_MODULES",
+                         "addOnGroup": DBRef('AddOnFeatureGroup', '6423ca3c055d08e9f39cdda1'),
+                         "subscription": "DEFAULT",
+                         "status": true,
+                         "isActive": true,
+                         "version": 1
+                       })

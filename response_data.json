@@ -1,0 +1,484 @@
+{
+  "output": [
+    {
+      "date_time": 1703485805000,
+      "fuel_height": 3238,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703485865000,
+      "fuel_height": 3238,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703485926000,
+      "fuel_height": 3238,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703485986000,
+      "fuel_height": 3238,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486046000,
+      "fuel_height": 3238.173585214641,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486106000,
+      "fuel_height": 3238.173585214641,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486166000,
+      "fuel_height": 3238.173585214641,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486226000,
+      "fuel_height": 3238.173585214641,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486286000,
+      "fuel_height": 3238.3471704292824,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486347000,
+      "fuel_height": 3238.520755643923,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486406000,
+      "fuel_height": 3238.520755643923,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486466000,
+      "fuel_height": 3238.520755643923,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486527000,
+      "fuel_height": 3238.520755643923,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486587000,
+      "fuel_height": 3238.6943408585644,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486647000,
+      "fuel_height": 3238.8679260732047,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486707000,
+      "fuel_height": 3238.8679260732056,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486767000,
+      "fuel_height": 3238.6943408585644,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486827000,
+      "fuel_height": 3238.6943408585644,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486887000,
+      "fuel_height": 3238.8679260732047,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703486948000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487008000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487067000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487128000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487188000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487248000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487308000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487368000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487428000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487488000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487549000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487609000,
+      "fuel_height": 3239.215096502487,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487669000,
+      "fuel_height": 3239.3886817171283,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487729000,
+      "fuel_height": 3239.3886817171283,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487789000,
+      "fuel_height": 3239.215096502487,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487849000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487909000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703487960000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488020000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488089000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488140000,
+      "fuel_height": 3239.041511287846,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488200000,
+      "fuel_height": 3239.215096502487,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488260000,
+      "fuel_height": 3239.3886817171283,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488320000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488380000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488440000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488500000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488561000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488621000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488680000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488741000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488801000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488861000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488921000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703488982000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703489041000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703489101000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703489162000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703489222000,
+      "fuel_height": 3239.5622669317695,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703489282000,
+      "fuel_height": 3239.3886817171283,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    },
+    {
+      "date_time": 1703489342000,
+      "fuel_height": 3239.215096502487,
+      "ignition_status": true,
+      "latitude": 6.87736,
+      "longitude": 80.0630149,
+      "speed": 0
+    }
+  ]
+}

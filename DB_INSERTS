@@ -1,0 +1,1 @@
+db.AddOnFeature.insert({"name" : "Fuel Summary Report", "code" : "ADD_ON_FUEL_REPORT", "addOnGroupCode" : "GEO_REPORT", "addOnGroup" : DBRef("AddOnFeatureGroup", ObjectId("61c44b8b9ea77a79c5435383")), "subscription" : "DEFAULT", "status" : true, "isActive" : true, "version" : 1})

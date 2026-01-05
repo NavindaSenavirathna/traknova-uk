@@ -1,0 +1,3 @@
+{"typeCode":"LOCATION","time":"2022-11-23 13:47:54","imei":"359633105263375","lat":6.8799916,"lon":79.8871266,"speed":"0","direction":"0","battery_voltage":null,"doorAlarm":null,"data":28.56,"protocol":"100","device":"",
+"io":{"2":{"Digital Input 2":0},"21":{"GSM Signal":4},"24":{"Speed":0},"66":{"External Voltage":5.043},"67":{"Battery Voltage":4.0040000000000004},"68":{"Battery Current":0},"69":{"GNSS Status":1},"80":{"Data Mode":1},
+"181":{"GNSS PDOP":0.7000000000000001},"182":{"GNSS HDOP":0.5},"200":{"Sleep Mode":0},"239":{"Ignition":0},"240":{"Movement":1},"252":{"252":1}},"version":2,"satalites":8}
